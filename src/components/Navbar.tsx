@@ -95,7 +95,8 @@ export default function Navbar() {
                         initial={{ opacity: 0, height: 0 }}
                         animate={{ opacity: 1, height: 'auto' }}
                         exit={{ opacity: 0, height: 0 }}
-                        className="md:hidden bg-surface border-b border-border overflow-hidden"
+                            className="md:hidden border-b border-border overflow-hidden"
+                            style={{ background: theme === 'dark' ? '#18181b' : '#fff', boxShadow: theme === 'dark' ? '0 2px 8px rgba(0,0,0,0.32)' : '0 2px 8px rgba(0,0,0,0.08)' }}
                     >
                         <div className="container mx-auto px-6 py-4 flex flex-col gap-4">
                             {navLinks.map((link) => (
